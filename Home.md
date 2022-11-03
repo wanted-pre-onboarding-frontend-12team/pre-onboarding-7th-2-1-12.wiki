@@ -1,8 +1,8 @@
 ![image](https://user-images.githubusercontent.com/50790145/198029049-2743a166-950d-4f4c-b9ba-bb7f1dda6995.png)
 
-## 원티드 프론트 프리온보딩 7차 12 TEAM - Assignment 2 WIKI 👋🏻
+## 원티드 프론트 프리온보딩 7차 12 TEAM - Assignment 3 WIKI 👋🏻
 
-> Assignment 2 주제 : - [특정 깃헙 레파지토리](https://github.com/angular/angular-cli)의 이슈 목록과 상세 내용을 확인하는 웹 사이트 구축(with. `동료학습`)
+> Assignment 3 주제 : - [알티모빌리티](https://www.wanted.co.kr/wd/133577)모바일 환경의 차량 대여 서비스 기업과제(with. `동료학습`)
 
 
 <br />
