@@ -31,3 +31,12 @@
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/50790145/200534816-1581ca0e-1f99-4546-950c-296d199e61f3.png">
 
+
+## 과제하면서 아하모먼트
+
+### 전역 상태 관리는 무조건 전역 상태관리 라이브러리 or Context API ?
+
+> NO !
+
++ 쿼리스트링(Query String)
++ 브라우저 스토리지(LocalStorage, SessionStorage)
